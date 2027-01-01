@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project dan keahlian ENO.dev.">
+  <title>ENO.dev | Project & Keahlian</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">ENO<span>.dev</span></a>
+      <button class="menu-toggle" id="tombolMenu" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav id="menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a class="active" href="showcase.html">Project &amp; Keahlian</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+      <button class="theme-toggle" id="tombolTema" type="button" aria-pressed="false">Mode gelap</button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading">
+      <p class="eyebrow">MY WORKSPACE</p>
+      <h1>Project &amp; Keahlian</h1>
+      <p>Tempat untuk menampilkan proyek yang saya kerjakan dan kemampuan yang sedang saya kembangkan.</p>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="projectTitle">
+      <div class="section-heading section-heading-left">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 id="projectTitle">Project Saya</h2>
+        <p>Tambahkan dokumentasi proyek, tampilan aplikasi, atau hasil karya.</p>
+      </div>
+      <div class="upload-panel" data-gallery="projects">
+        <h3>Tambah project ke galeri</h3>
+        <label class="drop-zone" for="projectFiles" tabindex="0">
+          <span class="drop-icon">＋</span>
+          <strong>Seret gambar ke sini</strong>
+          <span>atau klik untuk memilih gambar (JPG, PNG, WEBP, GIF)</span>
+        </label>
+        <input class="file-input" id="projectFiles" type="file" accept="image/*" multiple>
+        <div class="upload-fields">
+          <label>Judul project
+            <input class="item-title" type="text" maxlength="70" placeholder="Contoh: Project Nightfall">
+          </label>
+          <label>Deskripsi singkat
+            <input class="item-description" type="text" maxlength="180" placeholder="Jelaskan project secara singkat">
+          </label>
+        </div>
+        <div class="upload-actions">
+          <span class="selected-files" aria-live="polite">Belum ada gambar dipilih.</span>
+          <button class="primary-button save-gallery" type="button">Tambahkan ke galeri</button>
+        </div>
+        <p class="form-message" aria-live="polite"></p>
+      </div>
+      <div class="gallery-grid" id="projectGallery">
+        <p class="empty-gallery">Belum ada project. Tambahkan gambar pertamamu di atas.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="skillTitle">
+      <div class="section-heading section-heading-left">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2 id="skillTitle">Keahlian</h2>
+        <p>Tampilkan teknologi, tools, atau dokumentasi kemampuan yang sedang dipelajari.</p>
+      </div>
+      <div class="upload-panel" data-gallery="skills">
+        <h3>Tambah keahlian ke galeri</h3>
+        <label class="drop-zone" for="skillFiles" tabindex="0">
+          <span class="drop-icon">＋</span>
+          <strong>Seret gambar ke sini</strong>
+          <span>atau klik untuk memilih gambar (JPG, PNG, WEBP, GIF)</span>
+        </label>
+        <input class="file-input" id="skillFiles" type="file" accept="image/*" multiple>
+        <div class="upload-fields">
+          <label>Nama keahlian
+            <input class="item-title" type="text" maxlength="70" placeholder="Contoh: Web Development">
+          </label>
+          <label>Deskripsi singkat
+            <input class="item-description" type="text" maxlength="180" placeholder="Contoh: HTML, CSS, dan JavaScript">
+          </label>
+        </div>
+        <div class="upload-actions">
+          <span class="selected-files" aria-live="polite">Belum ada gambar dipilih.</span>
+          <button class="primary-button save-gallery" type="button">Tambahkan ke galeri</button>
+        </div>
+        <p class="form-message" aria-live="polite"></p>
+      </div>
+      <div class="gallery-grid" id="skillGallery">
+        <p class="empty-gallery">Belum ada keahlian. Tambahkan gambar pertamamu di atas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="tahun"></span> ENO.dev — Built with curiosity.</p>
+  </footer>
+</body>
+</html>

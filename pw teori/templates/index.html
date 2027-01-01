@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ENO.dev — personal portfolio mahasiswa Informatika.">
+  <title>ENO.dev | Home</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">ENO<span>.dev</span></a>
+      <button class="menu-toggle" id="tombolMenu" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav id="menu" class="nav-menu">
+        <a class="active" href="index.html">Home</a>
+        <a href="showcase.html">Project &amp; Keahlian</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+      <button class="theme-toggle" id="tombolTema" type="button" aria-pressed="false">Mode gelap</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Halo, saya <span>M.Fahcriansyah(ENO)</span></h1>
+        <h2>Mahasiswa Informatika &amp; Tech Enthusiast</h2>
+        <p class="hero-description">
+          Saya sedang belajar dan mengembangkan kemampuan di bidang pemrograman,
+          pengembangan web, database, serta game development. Selamat datang di
+          ruang digital tempat saya menyimpan proses dan hasil karya.
+        </p>
+        <div class="hero-actions">
+          <a class="button-link" href="showcase.html">Lihat Karya Saya</a>
+          <a class="text-link" href="kontak.html">Hubungi saya →</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="../asset/aku.jpeg" alt="Ilustrasi kelinci pixel art"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="art-fallback">✦<br>ENO.DEV</div>
+        <span class="pixel-tag">CREATIVE MODE: ON</span>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2>Lebih dekat dengan saya</h2>
+      </div>
+      <div class="intro-card">
+        <div class="pixel-symbol" aria-hidden="true">▣</div>
+        <div>
+          <h3>Belajar, mencoba, dan berkembang.</h3>
+          <p>
+            Saya tertarik mengeksplorasi teknologi dan membuat sesuatu dari ide
+            menjadi karya yang bisa digunakan. Bagi saya, setiap proyek adalah
+            kesempatan untuk belajar, bereksperimen, dan meningkatkan kemampuan.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+        <h2>ENO.dev</h2>
+        <p>Building ideas into digital experiences.</p>
+
+        <div class="footer-links">
+            <a href="https://www.instagram.com/jst_eno?avpt=emp6bHljbG0wcHk5" target="_blank">
+                Instagram
+            </a>
+
+            <a href="https://www.tiktok.com/@eno_canz5?_r=1&_t=ZS-9CiK9T4geec" target="_blank">
+                TikTok
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; <span id="tahun"></span> ENO.dev. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>

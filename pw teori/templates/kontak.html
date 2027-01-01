@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi ENO.dev.">
+  <title>ENO.dev | Kontak</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html">ENO<span>.dev</span></a>
+      <button class="menu-toggle" id="tombolMenu" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav id="menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="showcase.html">Project &amp; Keahlian</a>
+        <a class="active" href="kontak.html">Kontak</a>
+      </nav>
+      <button class="theme-toggle" id="tombolTema" type="button" aria-pressed="false">Mode gelap</button>
+    </div>
+  </header>
+
+  <main class="page-main contact-main">
+    <section class="page-heading">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h1>Hubungi Saya</h1>
+      <p>Punya pertanyaan, ide, atau ingin berdiskusi? Kirim pesan melalui formulir berikut.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-note">
+        <span class="pixel-symbol" aria-hidden="true">✉</span>
+        <h2>Mari terhubung!</h2>
+        <p>Saya terbuka untuk berdiskusi tentang teknologi, pemrograman, dan pengembangan proyek.</p>
+        <p class="small-note">Formulir ini merupakan tampilan frontend. Untuk benar-benar mengirim pesan, perlu dihubungkan ke backend atau layanan formulir.</p>
+      </div>
+
+     <form class="contact-form" id="contactForm" novalidate>
+
+    <div class="form-group">
+        <label for="nama">Nama</label>
+        <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Masukkan nama kamu"
+        >
+        <small class="error-message" id="namaError"></small>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Masukkan email kamu"
+        >
+        <small class="error-message" id="emailError"></small>
+    </div>
+
+    <div class="form-group">
+        <label for="pesan">Pesan</label>
+        <textarea
+            id="pesan"
+            name="pesan"
+            placeholder="Tuliskan pesan kamu..."
+        ></textarea>
+        <small class="error-message" id="pesanError"></small>
+    </div>
+
+    <button type="submit">Kirim Pesan</button>
+
+    <p id="formSuccess"></p>
+</form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="tahun"></span> ENO.dev — Built with curiosity.</p>
+  </footer>
+</body>
+</html>
